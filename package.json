@@ -17,12 +17,12 @@
   },
   "dependencies": {
     "debug": "^4.4.3",
-    "googleapis": "^190.0.0",
+    "googleapis": "^191.0.0",
     "nconf": "^0.13.0"
   },
   "devDependencies": {
     "@sequencemedia/eslint-config-standard": "0.4.9",
-    "@sequencemedia/eslint-config-typescript": "0.2.22",
+    "@sequencemedia/eslint-config-typescript": "0.2.23",
     "@types/debug": "^4.1.13",
     "@types/nconf": "^0.10.7",
     "@types/node": "^26.6.11",
